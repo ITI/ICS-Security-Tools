@@ -48,6 +48,7 @@ Developed as a community asset
 - [Proxyd](https://github.com/Dartmouth-Trustlab/proxy) - TCP Proxy for testing hammer based parsers (such as the DNP3 parser above)
 - [ICSNPP DNP3 for Zeek](https://github.com/cisagov/icsnpp-dnp3) - DHS CISA DNP3 logging extensions to Zeek
 - [dnp3 - rust implementation](https://github.com/stepfunc/dnp3) - Rust implementation of DNP3 (IEEE 1815) with idiomatic bindings for C, .NET, and Java
+- [dnp3-master](https://github.com/tarfouss3/dnp3/tree/main/dnp3-master) - Desktop GUI DNP3 master in Python. Polls an outstation, sends commands, decodes every frame field by field and supports Secure Authentication v5.
 
 ### Traffic Generation
 
