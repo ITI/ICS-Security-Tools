@@ -48,6 +48,7 @@ Developed as a community asset
 - [HVACScanner](https://github.com/musicmancorley/HVACScanner) - Locates Honeywell/Tridium/Niagara HVAC JACEs/Controllers via HTTP fingerprints/strings.
 - [ICS Security Scripts](https://github.com/tijldeneut/ICSSecurityScripts) - Various industrial security scripts.
 - [Caldera for OT Plugins](https://github.com/mitre/caldera-ot) - A collection of plugins that extend Caldera to the Operational Technology (OT) environment. The Caldera for OT plugins enable adversary emulation in the OT environment.
+- [OTserver Otter](https://github.com/OTserverOtter/OTserver-otter) - Read-only OT discovery tool for Windows and Linux (CLI and GUI). It collects device identity, firmware, interface, and topology data using ARP, PROFINET (DCP and PNIO), S7, EtherNet/IP, BACnet, Omron FINS, Beckhoff ADS, Niagara Fox, DNP3, IEC 61850, Modbus TCP, OPC UA, SNMP, LLDP, CDP, NetBIOS, SMB, RPC, and HTTP/HTTPS. Scan results export as JSON and can be imported into [OTserver](https://github.com/OTserverOtter/OTserver) for asset management and vulnerability matching.
 
 ## Robotics
 
